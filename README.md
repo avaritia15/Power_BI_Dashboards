@@ -23,3 +23,27 @@ Check out the dashboards below. Each project includes its own README file explai
 * 🔎 Drill-Through for Detailed Data Analysis
 
 [**View Full Project 1 Details (README)**](/Data_Jobs_v1/README.md)
+
+## 📉 Data Jobs Dashboard (V2 - Single-Page Focus)
+
+![Data Jobs Dashboard 2.0](/images/Project2_Page1.png)
+
+**Key Power BI Skills Demonstrated (Showing Progress):**
+* 🎨 Advanced Dashboard Design (Single-Page Layout and User Experience Optimization)
+* ⚙️ Advanced Data Cleaning and Transformation Using Power Query
+* 🔗 Data Modeling Using Star Schema Principles
+* 🧮 Explicit DAX Measures (Including `CALCULATE` and Filter Context Modifications)
+* 📊 Dynamic Charts and Visualizations Controlled by Parameters and Slicers
+* 🎛️ Field and Numeric Parameters for Interactive "What-If" Analysis
+* 🌍 Improved Geographic Data Analysis and Map Visualizations
+* 🔢 Advanced KPI Card Visualizations
+* 🎚️ Enhanced Slicers and Cross-Filtering for Interactive Data Exploration
+* ✨ Report Performance and Optimization Techniques
+
+[**View Full Project 2 Details (README)**](/Data_Jobs_v2/README.md)
+
+## About This Portfolio
+
+Each dashboard featured in this portfolio has its own `README.md` file within its project folder. These files provide more information about the project's goals, data sources, Power BI techniques used, and the steps taken to build each dashboard.
+
+The datasets used in these projects were provided by **Luke Barousse** as part of his free YouTube course, [Power BI for Data Analytics - Full Course for Beginners](https://www.youtube.com/watch?v=FwjaHCVNBWA). The course served as a learning resource for developing my Power BI skills and gaining hands-on experience in data analysis, visualization, and dashboard development.
